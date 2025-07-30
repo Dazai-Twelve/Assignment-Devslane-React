@@ -1,10 +1,10 @@
-import React, { useMemo } from 'react'; // Import useMemo
+import React, { useMemo } from 'react'; 
 import * as Yup from 'yup';
 import { Formik } from 'formik';
 import Button from './Button'; 
 import { Link } from 'react-router-dom';
 
-function ForgotPswd() {
+function ForgotPassword() {
   const forgotpassSchema = useMemo(() => Yup.object().shape({
     email: Yup.string()
       .email("Invalid email address")
@@ -12,8 +12,11 @@ function ForgotPswd() {
   }), []); 
 
   return (
-    <div className="flex items-center justify-center w-full h-screen bg-gray-100">
+    <div className="flex items-center justify-center w-full h-screen bg-rose-300">
       <div className="p-8 bg-white rounded-lg shadow-xl w-full max-w-md">
+        <div>
+          <img src="/logo.png" alt="SnowDen Logo" className="mx-auto mb-4" />
+        </div>
         <h2 className="text-2xl font-bold mb-6 text-center text-gray-800">Forgot Password</h2>
         <Formik
           initialValues={{ email: '' }} 
@@ -56,11 +59,11 @@ function ForgotPswd() {
           )}
         </Formik>
         <p className="mt-4 text-center text-sm text-gray-600">
-          Remember your password? <Link to="/log-in" className="font-medium text-blue-600 hover:text-blue-500">Login</Link>
+          Move Back to Login <Link to="/log-in" className="font-medium text-blue-600 hover:text-blue-500">Login</Link>
         </p>
       </div>
     </div>
   );
 }
 
-export default ForgotPswd;
+export default ForgotPassword;

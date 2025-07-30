@@ -6,7 +6,7 @@ function Footer() {
     <div className="bg-gray-900 rounded-t-md w-full">
       <div className="flex flex-row justify-between items-center text-white p-6 w-full">
         <div className="m-6">
-          <img src="/public/logo.png" className="mx-auto md:w-42 w-36" />
+          <img src="/logo.png" className="mx-auto md:w-42 w-36" />
           <h2 className="text-4xl italic text-center text-red-400 font-Caveat">
             SnowDen
           </h2>

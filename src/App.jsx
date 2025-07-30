@@ -7,8 +7,8 @@ import Footer from './Footer.jsx';
 import CartPage from './CartPage.jsx';
 import NotFound from './NotFound.jsx';
 import SignUp from './SignUp.jsx';
-import Login from './LogIn.jsx';
-import ForgotPswd from './ForgotPswd.jsx';
+import Login from './Login.jsx';
+import ForgotPassword from './ForgotPassword.jsx';
 
 export default function App() {
   const [cart, setCart] = useState(function() {
@@ -54,7 +54,7 @@ export default function App() {
           <Route path='*' element={<NotFound />} />
 
           <Route path="sign-Up" element={<SignUp />} />
-          <Route path="/*/forgotpswd" element={<ForgotPswd />} />
+          <Route path="/*/forgotpassword" element={<ForgotPassword />} />
           <Route path="log-in" element={<Login />} />
         </Routes>
       </div>

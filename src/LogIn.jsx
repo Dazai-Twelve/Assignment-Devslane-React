@@ -3,7 +3,7 @@ import Button from "./Button";
 import { Formik } from "formik";
 import * as Yup from "yup";    
 import { Link } from "react-router";
-import ForgotPswd from "./ForgotPswd";
+import ForgotPassword from "./ForgotPassword";
 
 export default function Login() {
   const loginSchema = Yup.object().shape({
@@ -93,7 +93,7 @@ export default function Login() {
             </Button>
 
             <div className="mt-4 text-sm text-center">
-              <Link to="/*/forgotpswd" className="text-blue-500 hover:underline">
+              <Link to="/*/forgotpassword" className="text-blue-500 hover:underline">
                 Forgot Password?
               </Link>
             </div>
