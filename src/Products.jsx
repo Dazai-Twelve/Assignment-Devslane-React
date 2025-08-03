@@ -45,4 +45,4 @@ export default function Products({ products }) {
       </div>  
     </div>
   );
-}
+} 
