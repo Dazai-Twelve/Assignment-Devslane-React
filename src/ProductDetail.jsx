@@ -223,6 +223,6 @@ export default function ProductDetail({ onCartChange }) {
       </div>
 
       
-    </div>
+    </div> 
   );
 }
