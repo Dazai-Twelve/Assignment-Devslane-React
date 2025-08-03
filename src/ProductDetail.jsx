@@ -140,7 +140,7 @@ export default function ProductDetail({ onCartChange }) {
   }
 
   if (!product) {
-    return <NotFound />;
+    return <Loading />;
   }
 
   return (
@@ -214,7 +214,6 @@ export default function ProductDetail({ onCartChange }) {
               Add to Cart
             </Button>
 
-            {/* Product Counter Info */}
             <div className="mt-4 text-sm text-gray-600">
               Product {allProducts.findIndex(p => p.id === currentId) + 1} of {allProducts.length}
             </div>
