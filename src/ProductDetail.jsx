@@ -187,7 +187,7 @@ export default function ProductDetail({ onCartChange }) {
             <img 
               src={product.thumbnail} 
               alt={product.title}
-              className="w-full object-cover rounded"
+              className="shadow-lg h-auto object-cover rounded"
             />
           </div>
           
