@@ -5,7 +5,6 @@ import { Formik } from 'formik';
 import axios from 'axios';
 import * as Yup from 'yup';
 
-// The validation schema, providing detailed error messages.
 const loginSchema = Yup.object().shape({
   email: Yup.string()
     .email("Invalid email address")
@@ -16,8 +15,7 @@ const loginSchema = Yup.object().shape({
 });
 
 export default function Login(props) {
-  // This is the login function from your first file.
-  // It's placed inside the component to access 'props' for calling setUser.
+
   const callLoginApi = (values, { setSubmitting }) => {
     axios.post('https://myeasykart.codeyogi.io/login', {
       email: values.email,
@@ -26,30 +24,26 @@ export default function Login(props) {
       console.log("login successfull");
       const { user, token } = response.data;
       localStorage.setItem("token", token);
-      // 'props.setUser' is assumed to be passed from your App component.
       if (props.setUser) {
         props.setUser(user);
       }
       setSubmitting(false);
     }).catch((error) => {
       console.log("login failed: ", error);
-      // You can add an alert for the user here, e.g., toast.error("Invalid credentials").
       setSubmitting(false);
     });
   };
 
   return (
-    // The background image and layout from your first file have been applied here.
     <div className="bg-[url(https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/40f57d0a-9e8f-4f16-bb72-6cc6a39d37da.png)] min-h-screen w-full flex flex-col items-center justify-start">
       <GrCart className='text-white font-black text-9xl my-24' />
 
       <Formik
         initialValues={{ email: "", password: "" }}
         validationSchema={loginSchema}
-        onSubmit={callLoginApi} // The login function is now connected to the form's submit event.
+        onSubmit={callLoginApi} 
       >
         {({ handleSubmit, handleChange, handleBlur, values, errors, touched, isSubmitting }) => (
-          // The form's styling is updated to match the theme of your first file.
           <form
             onSubmit={handleSubmit}
             className='p-10 border border-white rounded-xl flex flex-col'
@@ -86,7 +80,7 @@ export default function Login(props) {
               {touched.password && errors.password && <p className='text-red-400 text-xs mt-1'>{errors.password}</p>}
             </div>
 
-            <p className='text-gray-300 text-xs font-semibold mb-5 mt-2'>New? <Link to="/signup" className='text-white hover:text-gray-300'>click here to signup.</Link></p>
+            <p className='text-gray-300 text-xs font-semibold mb-5 mt-2'>New? <Link to="/sig-nUp" className='text-white hover:text-gray-300'>click here to signup.</Link></p>
 
             <button
               type='submit'
