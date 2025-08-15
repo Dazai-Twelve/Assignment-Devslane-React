@@ -1,7 +1,7 @@
 import { useContext } from "react";
 import React from "react";
 import { Navigate } from "react-router-dom"
-import { UserContext } from "./app";
+import { UserContext } from "./App";
 
 //Redirects to login page if user does not exists else children
 export default function UserRoute({children}){
