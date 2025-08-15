@@ -80,7 +80,7 @@ export default function Login(props) {
               {touched.password && errors.password && <p className='text-red-400 text-xs mt-1'>{errors.password}</p>}
             </div>
 
-            <p className='text-gray-300 text-xs font-semibold mb-5 mt-2'>New? <Link to="/sig-nUp" className='text-white hover:text-gray-300'>click here to signup.</Link></p>
+            <p className='text-gray-300 text-xs font-semibold mb-5 mt-2'>New? <Link to="/sign-Up" className='text-white hover:text-gray-300'>click here to signup.</Link></p>
 
             <button
               type='submit'
